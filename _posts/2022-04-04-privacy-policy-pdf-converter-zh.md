@@ -4,7 +4,7 @@ typora-copy-images-to: ../image
 layout: private
 title: pdf-格式转换
 date: 2022-04-07 15:12
-permalink: /privacy/ebook-converter/zh/
+permalink: /privacy/pdf-converter/zh/
 ---
 
 ## pdf-格式转换隐私政策
